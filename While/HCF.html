@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let num1=Number(prompt("Enter the Number 1"));
+        let num2=Number(prompt("Enter the Number 2"));
+        let count=1;
+        let hcf;
+        while(count<=num1&&count<=num2){
+            if(num1%count==0 && num2%count==0){
+                hcf=count;
+            }
+            count++;
+        }
+        console.log(hcf);
+    </script>
+</body>
+</html>

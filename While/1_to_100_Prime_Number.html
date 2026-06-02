@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        let num1 = 1;
+        let count;
+        let counter=0;
+        while (num1 <= 100) {
+            let num2 = 1;
+             count = 0;
+            while (num2 <= num1) {
+                if (num1 % num2 == 0) {
+                    count++;
+                }
+                num2++
+            }
+            if (count == 2) {
+                console.log("Prime Number is " + num1);
+                counter++;
+            }
+            num1++;
+        }
+        console.log(counter);
+        
+    </script>
+</body>
+
+</html>

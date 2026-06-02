@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        let num1 = Number(prompt("Enter first number"));
+        let num2 = Number(prompt("Enter second number"));
+
+        let max = (num1 > num2) ? num1 : num2;
+        let lcm;
+
+        for (let i = max; ; i++) {
+            if (i % num1 === 0 && i % num2 === 0) {
+                lcm = i;
+                break;
+            }
+        }
+
+        console.log("LCM is: " + lcm);
+    </script>
+</body>
+
+</html>

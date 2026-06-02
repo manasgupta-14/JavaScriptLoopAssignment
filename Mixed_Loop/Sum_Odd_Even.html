@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let num=Number(prompt("Enter the Number "));
+        let EvenSum=0,OddSum=0;
+        for(let i=1;i<=num;i++){
+            if(i%2===0){
+                console.log(i);
+                EvenSum=EvenSum+i;
+            }
+            if(i%3===0){
+                console.log(i);
+                OddSum=OddSum+i;
+            }
+        }
+
+        console.log("Sum Of Even is "+EvenSum);
+        console.log("Sum Of Odd is "+OddSum);
+    </script>
+</body>
+</html>

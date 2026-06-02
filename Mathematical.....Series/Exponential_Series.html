@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let x=Number(prompt("Enter the x"));
+        let n=Number(prompt("Enter the Number of Terms"));
+
+        let sum=0;
+
+        for(let i=1;i<=n;i++){
+            
+            let fact=1;
+
+            for(let j=1;j<=i;j++){
+                fact=fact*j;
+            }
+
+            let term=(x**i)/fact;
+
+            if(i%2===0){
+                sum=sum-term;
+            }else{
+                sum=sum+term;
+            }
+        }
+
+        console.log("Sum of Series is "+sum);
+    </script>
+</body>
+</html>

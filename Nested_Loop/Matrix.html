@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Matrix Sum</title>
+</head>
+<body>
+    <script>
+        let rows = Number(prompt("Enter the Number of rows"));
+        let cols = Number(prompt("Enter the Number of Columns"));
+
+        let matrix = [];
+
+        for(let i = 0; i < rows; i++){
+            matrix[i] = [];
+            for(let j = 0; j < cols; j++){
+                matrix[i][j] = parseInt(prompt(`Enter the Value for [${i}][${j}]`));
+            }
+        }
+
+        console.log("--- ROW SUMS ---");
+        for(let i = 0; i < rows; i++){
+            let rowSum = 0;
+            let rowStr = ""; 
+            for(let j = 0; j < cols; j++){
+                rowStr = rowStr + matrix[i][j] + " "; 
+                rowSum = rowSum + matrix[i][j];
+            }
+            console.log(rowStr + " | Row Sum is: " + rowSum);
+        }
+
+        console.log("--- COLUMN SUMS ---");
+        for(let i = 0; i < cols; i++){
+            let colSum = 0;
+            let colStr = ""; 
+            for(let j = 0; j < rows; j++){
+                colStr = colStr + matrix[j][i] + " "; 
+                colSum = colSum + matrix[j][i];
+            }
+            console.log(colStr + " | Col Sum is: " + colSum);
+        }
+    </script>
+</body>
+</html>

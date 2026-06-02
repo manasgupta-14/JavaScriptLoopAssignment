@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let num = Number(prompt("Enter the Number to find the Sum of All Factor"));
+
+        let sum=0;
+        console.log("All Factor are "+num+" is : ");
+
+        for(let i=0;i<=num;i++){
+            if(num%i===0){
+                sum=sum+i;
+                console.log(i);
+            }
+        }
+        console.log("Sum Of All Factor : "+sum);
+    </script>
+</body>
+</html>

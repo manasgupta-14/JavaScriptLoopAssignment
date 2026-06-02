@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let num=Number(prompt("Enter the number"));
+        let count=0;
+        do{
+            let digit= num%10;
+            if(digit>0){
+                count++;
+            }
+            num=parseInt(num/10);
+        }while(num>0)
+        console.log(count);
+    </script>
+</body>
+</html>

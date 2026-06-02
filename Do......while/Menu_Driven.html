@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        let choice;
+
+        do {
+            choice = Number(prompt(
+                "1. Addition\n2. Subtraction\n3. Multiply\n4. Divide\n5. Exit\nEnter your choice:"
+            ));
+
+            if (choice >= 1 && choice <= 4) {
+                let num1 = Number(prompt("Enter Number 1"));
+                let num2 = Number(prompt("Enter Number 2"));
+
+                switch (choice) {
+                    case 1:
+                        console.log(`Sum = ${num1 + num2}`);
+                        break;
+
+                    case 2:
+                        console.log(`Subtract = ${num1 - num2}`);
+                        break;
+
+                    case 3:
+                        console.log(`Multiply = ${num1 * num2}`);
+                        break;
+
+                    case 4:
+                        if (num2 === 0) {
+                            console.log("Cannot divide by 0 ");
+                        } else {
+                            console.log(`Divide = ${num1 / num2}`);
+                        }
+                        break;
+                }
+            }
+            else if (choice === 5) {
+                console.log("Exit ");
+            }
+            else {
+                console.log("Invalid Choice ");
+            }
+
+        } while (choice != 5);
+    </script>
+</body>
+
+</html>

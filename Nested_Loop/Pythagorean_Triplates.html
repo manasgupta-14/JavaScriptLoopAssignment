@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let n=Number(prompt("Enter the Number"));
+
+        for(let a=1;a<=n;a++){
+            for(let b=a;b<=n;b++){
+                for(let c=b;c<=n;c++){
+                    let left=a*a+b*b;
+                    let right=c*c;
+                    if(left===right){
+                        console.log(`They are Triplate ${a}, ${b}, ${c}\n`);
+                    }
+                }
+            }
+        }
+    </script>
+</body>
+</html>

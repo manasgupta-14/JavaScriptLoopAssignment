@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        let num;
+        let max = 0;
+
+        do {
+            num = Number(prompt("Enter the Number (0 to find Largest Number)"));
+            
+            if(num>max){
+                max=num; 
+            }
+        } while (num !== 0)
+
+        console.log(max);
+    </script>
+</body>
+
+</html>

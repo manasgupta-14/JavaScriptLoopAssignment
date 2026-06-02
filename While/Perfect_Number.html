@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let num=Number(prompt("Enter the Number"));
+        let count=1;
+        let sum=0
+        while(count<num){
+            if(num%count==0){
+                sum=sum+count;
+                console.log(count);
+            }
+            count++;
+        }
+        console.log("Sum of All Factor is equal of "+sum+" Number. So that "+num+" is Perfect Number");
+    </script>
+</body>
+</html>

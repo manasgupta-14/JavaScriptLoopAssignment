@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        let num = Number(prompt("Enter the Number"));
+        let Evensum = 0;
+        let Oddsum = 0;
+        do {
+            let digit = num % 10;
+            if (digit % 2 === 0) {
+                Evensum = Evensum + digit;
+            } else {
+                Oddsum = Oddsum + digit;
+            }
+            num = parseInt(num / 10);
+        } while (num > 0)
+        console.log("Sum of Even Number is : " + Evensum);
+        console.log("Sum of Odd Number is : " + Oddsum);
+
+    </script>
+</body>
+
+</html>
